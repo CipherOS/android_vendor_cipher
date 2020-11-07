@@ -220,6 +220,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     OmniJaws
 
+# Disable RescueParty due to high risk of data loss
+PRODUCT_PRODUCT_PROPERTIES += \
+    persist.sys.disable_rescue=true
+
 # Cipher Audio
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,vendor/cipher/prebuilt/media,$(TARGET_COPY_OUT_PRODUCT)/media)
