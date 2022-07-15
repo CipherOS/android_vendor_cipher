@@ -273,7 +273,8 @@ DEVICE_PACKAGE_OVERLAYS += \
     vendor/cipher/overlay/no-rro
 
 PRODUCT_PACKAGES += \
-    CipherNfcOverlay
+    CipherNfcOverlay \
+    NetworkStackOverlay
 
 
 ### Cipher Versioning Stuff Starts here 
