@@ -5,4 +5,7 @@
 
     <!-- Enable secure NFC by default -->
     <bool name="secure_nfc_default">true</bool>
+
+    <!-- Show a confirmation dialog before opening a URL from an NFC tag -->
+    <bool name="enable_nfc_url_open_dialog">true</bool>
 </resources>
