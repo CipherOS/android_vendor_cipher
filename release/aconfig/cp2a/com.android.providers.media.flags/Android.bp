@@ -1,0 +1,7 @@
+aconfig_values {
+    name: "aconfig-values-cipher-com.android.providers.media.flags-all",
+    package: "com.android.providers.media.flags",
+    srcs: [
+        "*_flag_values.textproto",
+    ],
+}
