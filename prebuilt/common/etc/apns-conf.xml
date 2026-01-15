@@ -964,9 +964,10 @@
   <apn carrier="Vodafone UA MMS" mcc="255" mnc="01" apn="mms" proxy="" port="" user="" password="" mmsc="http://mms" mmsproxy="192.168.10.10" mmsport="8080" type="mms" />
   <apn carrier="Beeline UA" mcc="255" mnc="02" apn="www.ab.kyivstar.net" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
   <apn carrier="Beeline UA MMS" mcc="255" mnc="02" apn="mms.kyivstar.net" proxy="" port="" user="" password="" mmsc="http://mms.kyivstar.net/" mmsproxy="10.10.10.10" mmsport="8080" type="mms" />
-  <apn carrier="Kyivstar" mcc="255" mnc="03" apn="www.kyivstar.net" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
-  <apn carrier="Kyivstar Prepaid" mcc="255" mnc="03" apn="www.ab.kyivstar.net" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
-  <apn carrier="Kyivstar MMS" mcc="255" mnc="03" apn="mms.kyivstar.net" proxy="" port="" user="" password="" mmsc="http://mms.kyivstar.net" mmsproxy="10.10.10.10" mmsport="8080" type="mms" />
+  <apn mcc="255" mnc="03" carrier="UA-KYIVSTAR MMS" apn="mms.kyivstar.net" authtype="0" carrier_id="1747" mmsc="http://mms.kyivstar.net" mmsport="8080" mmsproxy="10.10.10.10" type="mms" />
+  <apn mcc="255" mnc="03" carrier="HOS" apn="hos" carrier_id="1747" protocol="IPV4V6" roaming_protocol="IPV4V6" type="xcap" />
+  <apn mcc="255" mnc="03" carrier="IMS" apn="ims" carrier_id="1747" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
+  <apn mcc="255" mnc="03" carrier="UA-KYIVSTAR Internet" apn="internet" authtype="0" carrier_id="1747" port="8080" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,supl,fota,dun" />
   <apn carrier="lifecell" mcc="255" mnc="06" apn="internet" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
   <apn carrier="lifecell MMS" mcc="255" mnc="06" apn="mms" proxy="" port="" user="" password="" mmsc="http://mms.life" mmsproxy="10.10.10.10" mmsport="8080" type="mms" />
   <apn carrier="TriMob" mcc="255" mnc="07" apn="3g.utel.ua" proxy="" port="" user="" password="" mmsc="http://10.212.1.4/mms/wapenc" mmsproxy="10.212.3.148" mmsport="8080" type="default,supl,mms" />
