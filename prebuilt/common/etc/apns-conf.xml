@@ -1257,8 +1257,9 @@
   <apn carrier="Videotron MMS and XCAP over iWLAN" carrier_id="2008" mcc="302" mnc="500" apn="xcap" mmsc="http://media.videotron.com" type="mms,xcap" bearer_bitmask="18" user_visible="false"/>
   <apn carrier="Videotron XCAP" carrier_id="2008" mcc="302" mnc="500" apn="xcap" type="xcap" bearer_bitmask="1|2|3|9|10|11|13|14|15|20" user_visible="false"/>
   <apn carrier="Fizz" carrier_id="2417" mcc="302" mnc="500" apn="mobile.bm" mmsc="http://mms.mobile.bm" mmsproxy="mmsproxy.mobile.bm" mmsport="80" type="default,mms,supl" mvno_type="gid" mvno_match_data="55" user_editable="false"/>
-  <apn carrier="Fizz IMS" carrier_id="2417" mcc="302" mnc="500" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="55" user_visible="false" user_editable="false"/>
-  <apn carrier="Fizz XCAP" carrier_id="2417" mcc="302" mnc="500" apn="xcap" type="xcap" protocol="IP" roaming_protocol="IP" mvno_type="gid" mvno_match_data="55" user_visible="false" user_editable="false"/>
+  <apn mcc="302" mnc="500" carrier="Fizz IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="2417" mvno_match_data="55" mvno_type="gid" protocol="IPV6" roaming_protocol="IPV6" type="ims" user_editable="false" user_visible="false" />
+  <apn mcc="302" mnc="500" carrier="Fizz XCAP" apn="xcap" carrier_id="2417" mvno_match_data="55" mvno_type="gid" type="xcap" user_editable="false" user_visible="false" />
+  <apn mcc="302" mnc="500" carrier="Fizz SOS" apn="sos" carrier_id="2417" mvno_match_data="55" mvno_type="gid" protocol="IPV6" roaming_protocol="IPV6" type="emergency" user_visible="false" />
   <apn carrier="Videotron" carrier_id="2008" mcc="302" mnc="510" apn="media.ng" mmsc="http://media.videotron.com" type="default,mms,supl" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|20" user_editable="false"/>
   <apn carrier="Videotron IMS" carrier_id="2008" mcc="302" mnc="510" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" user_editable="false"/>
   <apn carrier="Videotron MMS and XCAP over iWLAN" carrier_id="2008" mcc="302" mnc="510" apn="xcap" mmsc="http://media.videotron.com" type="mms,xcap" bearer_bitmask="18" user_visible="false"/>
