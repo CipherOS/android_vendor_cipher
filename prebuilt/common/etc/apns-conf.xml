@@ -1229,7 +1229,7 @@
   <apn carrier="TELUS Tethered" carrier_id="1404" mcc="302" mnc="221" apn="isp.telus.com" type="dun" protocol="IP" roaming_protocol="IP" mvno_type="gid" mvno_match_data="5455" user_editable="false"/>
   <apn carrier="Eastlink" carrier_id="2252" mcc="302" mnc="270" apn="wisp.mobi.eastlink.ca" type="default,dun,supl,fota,hipri,ia" skip_464xlat="1" mtu="1500"/>
   <apn carrier="Eastlink IMS" carrier_id="2252" mcc="302" mnc="270" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" skip_464xlat="1" mtu="1500"/>
-  <apn carrier="Eastlink MMS" carrier_id="2252" mcc="302" mnc="270" apn="mms.mobi.eastlink.ca" type="mms" mmsc="http://mmss.mobi.eastlink.ca" mmsproxy="10.232.12.49" mmsport="8080" skip_464xlat="1" mtu="1500"/>
+  <apn mcc="302" mnc="270" carrier="Eastlink MMS" apn="mms.mobi.eastlink.ca" carrier_id="2252" mmsc="http://mmss.mobi.eastlink.ca" mmsport="8080" mmsproxy="10.232.12.49" type="mms" />
   <apn carrier="Eastlink XCAP" carrier_id="2252" mcc="302" mnc="270" apn="services" type="xcap" protocol="IPV4V6" roaming_protocol="IPV4V6" skip_464xlat="1" mtu="1500"/>
   <apn carrier="Chatr IMS" carrier_id="2055" mcc="302" mnc="320" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" bearer_bitmask="1|2|3|9|10|11|13|14|15|18|20" user_visible="false"/>
   <apn carrier="Chatr Internet" carrier_id="2055" mcc="302" mnc="320" apn="chatrweb.apn" mmsc="http://mms.chatrwireless.com" mmsproxy="mmsproxy.chatrwireless.com" mmsport="80" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
