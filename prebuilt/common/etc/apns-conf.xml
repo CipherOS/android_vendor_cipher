@@ -1184,11 +1184,13 @@
   <apn carrier="Xplore SOS" carrier_id="2435" mcc="302" mnc="130" apn="sos" type="emergency" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" user_visible="0" mtu="1430"/>
   <apn carrier="Xplore XCAP" carrier_id="2435" mcc="302" mnc="130" apn="xcap.xploremobile.com" type="xcap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_editable="0" mtu="1430"/>
   <apn carrier="Cogeco IMS" mcc="302" mnc="150" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
-  <apn carrier="Cogeco" mcc="302" mnc="150" apn="data.cogecomobile.ca" type="default,mms,xcap" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
   <apn carrier="Cogeco SOS" mcc="302" mnc="150" apn="sos" type="emergency" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
+  <apn mcc="302" mnc="150" carrier="Cogeco" apn="data.cogeco" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default" />
+  <apn mcc="302" mnc="150" carrier="Cogeco MMS" apn="mms.cogeco" mmsc="http://mms.cogeco.ca/" mmsport="8080" mmsproxy="10.232.12.49" protocol="IPV4V6" roaming_protocol="IPV4V6" type="mms" />
   <apn carrier="Cogeco IMS" mcc="302" mnc="151" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
-  <apn carrier="Cogeco" mcc="302" mnc="151" apn="data.cogecomobile.ca" type="default,mms,xcap" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
   <apn carrier="Cogeco SOS" mcc="302" mnc="151" apn="sos" type="emergency" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
+  <apn mcc="302" mnc="151" carrier="Cogeco" apn="data.cogeco" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default" />
+  <apn mcc="302" mnc="151" carrier="Cogeco MMS" apn="mms.cogeco" mmsc="http://mms.cogeco.ca/" mmsport="8080" mmsproxy="10.232.12.49" protocol="IPV4V6" roaming_protocol="IPV4V6" type="mms" />
   <apn carrier="Koodo" carrier_id="2020" mcc="302" mnc="220" apn="sp.koodo.com" mmsc="http://aliasredirect.net/proxy/koodo/mmsc" mmsproxy="mmscproxy.mobility.ca" mmsport="8799" type="default,mms,supl,ia" protocol="IPV4V6" roaming_protocol="IP" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|20" mvno_type="gid" mvno_match_data="4B4F" user_editable="false"/>
   <apn carrier="Koodo IMS" carrier_id="2020" mcc="302" mnc="220" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" bearer_bitmask="3|9|10|11|14|15|18|20" mvno_type="gid" mvno_match_data="4B4F" user_visible="false"/>
   <apn carrier="Koodo Services" carrier_id="2020" mcc="302" mnc="220" apn="services.koodo.com" mmsc="http://aliasredirect.net/proxy/koodo/mmsc" mmsproxy="mmscproxy.mobility.ca" mmsport="8799" type="mms,xcap" protocol="IPV6" roaming_protocol="IPV4V6" bearer_bitmask="18" mvno_type="gid" mvno_match_data="4B4F" user_editable="false"/>
