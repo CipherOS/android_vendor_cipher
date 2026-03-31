@@ -388,6 +388,12 @@ PRODUCT_PRODUCT_PROPERTIES += \
 DEVICE_PACKAGE_OVERLAYS += vendor/cipher/overlay/blur
 endif
 
+# SurfaceFlinger boost
+ifeq ($(SURFACE_FLINGER_BOOST),true)
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.surface_flinger.uclamp.min=180
+endif
+
 # One Handed Mode
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.support_one_handed_mode=true
