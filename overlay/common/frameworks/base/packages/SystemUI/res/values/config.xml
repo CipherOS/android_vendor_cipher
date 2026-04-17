@@ -68,4 +68,7 @@
 
     <!-- Long-press on the lockscreen shows the customize lockscreen entry point -->
     <bool name="long_press_keyguard_customize_lockscreen_enabled">true</bool>
+
+    <!-- Configuration to swipe to open glanceable hub -->
+    <bool name="config_swipeToOpenGlanceableHub">true</bool>
 </resources>
