@@ -2,4 +2,7 @@
 <resources>
     <!-- Keep NFC disabled by default -->
     <bool name="enable_nfc_default">false</bool>
+
+    <!-- Enable secure NFC by default -->
+    <bool name="secure_nfc_default">true</bool>
 </resources>
