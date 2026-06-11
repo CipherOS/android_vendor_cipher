@@ -1491,6 +1491,8 @@
   <apn carrier="Mint" mcc="310" mnc="240" apn="Wholesale" type="default,supl,mms,ia" mmsc="http://wholesale.mmsmvno.com/mms/wapenc" mmsport="8080" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="gid" mvno_match_data="756D" />
   <apn carrier="US Mobile" mcc="310" mnc="240" apn="pwg" mmsc="http://pwg.mmsmvno.com/mms/wapenc" type="default,supl,mms" protocol="IPV4V6" roaming_protocol="IP" mvno_match_data="6901" mvno_type="gid" />
   <apn mcc="310" mnc="240" carrier="tello" apn="tello" carrier_id="2578" mmsc="http://wholesale.mmsmvno.com/mms/wapenc" mvno_match_data="6941" mvno_type="gid" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,supl,mms" />
+  <apn mcc="310" mnc="240" carrier="Project Fi - T" apn="h2g2" mvno_match_data="4276" mvno_type="gid" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ia" />
+  <apn mcc="310" mnc="240" carrier="Project Fi - T" apn="h2g2" mmsc="http://mmsc1.g-mms.com/mms/wapenc" mvno_match_data="4276" mvno_type="gid" password="none" protocol="IPV6" roaming_protocol="IP" server="*" user="none" />
   <apn carrier="T-Mobile US IMS" carrier_id="1" mcc="310" mnc="260" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV4V6" bearer_bitmask="14|18|20" mtu="1440" user_visible="false" />
   <apn carrier="T-Mobile MMS" carrier_id="1" mcc="310" mnc="260" apn="TMUS" mmsc="http://mms.msg.eng.t-mobile.com/mms/wapenc" type="mms,xcap" protocol="IPV6" roaming_protocol="IPV6" bearer_bitmask="18" user_visible="false" />
   <apn carrier="T-Mobile US" carrier_id="1" mcc="310" mnc="260" apn="fast.t-mobile.com" mmsc="http://mms.msg.eng.t-mobile.com/mms/wapenc" type="default,supl,ia,mms,xcap" protocol="IPV6" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|17|20" mtu="1440" />
