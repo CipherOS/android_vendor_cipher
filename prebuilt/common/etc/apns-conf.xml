@@ -194,9 +194,12 @@
   <apn mcc="208" mnc="10" carrier="SFR IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="27" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
   <apn mcc="208" mnc="10" carrier="SFR attach" apn="" carrier_id="27" protocol="IPV4V6" type="ia" />
   <apn mcc="208" mnc="10" carrier="SFR webphone" apn="sl2sfr" carrier_id="27" mmsc="http://mms1" mmsport="8080" mmsproxy="10.151.0.1" protocol="IPV4V6" type="default,mms,supl,dun,hipri,xcap" />
-  <apn carrier="Free Mobile" mcc="208" mnc="15" apn="free" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
-  <apn carrier="Free Mobile MMS" mcc="208" mnc="15" apn="mmsfree" proxy="" port="" user="" password="" mmsc="http://mms.free.fr" type="mms" />
   <apn carrier="Iliad Int" mcc="208" mnc="15" apn="iliad" mmsc="http://mms.iliad-italia.it" type="default,supl,mms" mvno_match_data="F003" mvno_type="gid" />
+  <apn mcc="208" mnc="15" carrier="Free" apn="free" authtype="0" carrier_id="1958" mmsc="http://mms.free.fr" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,dun,hipri,supl,mms,ia" />
+  <apn mcc="208" mnc="15" carrier="Free Gp" apn="free.gp" mmsc="http://mms.free.gp" mvno_match_data="F007" mvno_type="gid" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,mms" />
+  <apn mcc="208" mnc="15" carrier="Free Mq" apn="free.mq" mmsc="http://mms.free.mq" mvno_match_data="F008" mvno_type="gid" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,mms" />
+  <apn mcc="208" mnc="15" carrier="Free Re" apn="free.re" carrier_id="2127" mmsc="http://mms.free.re" mvno_match_data="F2330002" mvno_type="gid" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,dun,supl,mms" />
+  <apn mcc="208" mnc="15" carrier="IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="1958" mtu="1280" protocol="IPV6" roaming_protocol="IPV6" type="ims" />
   <apn carrier="Legos" mcc="208" mnc="17" apn="bornsip" type="default,supl" />
   <apn carrier="Legos MMS" mcc="208" mnc="17" apn="bornsipmms" mmsc="http://mms.bornsip.fr:8191" type="mms" />
   <apn carrier="Web" mcc="208" mnc="20" apn="mmsbouygtel.com" proxy="" port="" user="" password="" mmsc="http://wap.bouygtel.fr/" type="default,supl" />
