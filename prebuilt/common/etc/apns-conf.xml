@@ -204,16 +204,19 @@
   <apn carrier="Iliad Int" mcc="208" mnc="15" apn="iliad" mmsc="http://mms.iliad-italia.it" type="default,supl,mms" mvno_match_data="F003" mvno_type="gid" />
   <apn carrier="Legos" mcc="208" mnc="17" apn="bornsip" type="default,supl" />
   <apn carrier="Legos MMS" mcc="208" mnc="17" apn="bornsipmms" mmsc="http://mms.bornsip.fr:8191" type="mms" />
-  <apn carrier="Bouygues Telecom" mcc="208" mnc="20" apn="mmsbouygtel.com" proxy="" port="" user="" password="" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" mmsproxy="62.201.129.226" mmsport="8080" mvno_type="spn" mvno_match_data="Bouygues Telecom" type="default,supl,mms" />
-  <apn carrier="Bouygues Pro" mcc="208" mnc="20" apn="a2bouygtel.com" user="a2b" password="acces" type="default,supl" />
-  <apn carrier="Bouygues WAP" mcc="208" mnc="20" apn="mmsbouygtel.com" type="default,supl" />
-  <apn carrier="Bouygues MMS" mcc="208" mnc="20" apn="mmsbouygtel.com" proxy="" port="" user="" password="" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" mmsproxy="62.201.129.226" mmsport="8080" mvno_type="spn" mvno_match_data="Bouygues Telecom" type="default,supl,mms" />
   <apn carrier="Web" mcc="208" mnc="20" apn="mmsbouygtel.com" proxy="" port="" user="" password="" mmsc="http://wap.bouygtel.fr/" type="default,supl" />
   <apn carrier="Lebara internet" mcc="208" mnc="20" apn="fr.lebara.mobi" proxy="" port="" user="" password="" mmsc="" mvno_type="spn" mvno_match_data="Lebara" type="default,supl" />
   <apn carrier="Numericable 3G" mcc="208" mnc="20" apn="numericable.fr" proxy="" port="" user="" password="" mmsc="http://m.numericable.fr" mvno_type="spn" mvno_match_data="Numericable" type="default,supl" />
   <apn carrier="Simyo Web" mcc="208" mnc="20" apn="gprs-service-fr.net" proxy="195.230.105.25" port="8080" user="" password="" mmsc="" mvno_type="spn" mvno_match_data="Simyo" authtype="3" type="default,supl" />
-  <apn carrier="BouyguesGPRS ISP" mcc="208" mnc="21" apn="ebouygtel.com" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
-  <apn carrier="MMS Bouygues" mcc="208" mnc="21" apn="mmsbouygtel.com" proxy="" port="" user="" password="" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" mmsproxy="62.201.129.226" mmsport="8080" type="mms" />
+  <apn mcc="208" mnc="20" carrier="Bouygues IA" apn="" mvno_match_data="20820260" mvno_type="imsi" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ia" />
+  <apn mcc="208" mnc="20" carrier="Bouygues IA" apn="" mvno_match_data="20820261" mvno_type="imsi" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ia" />
+  <apn mcc="208" mnc="20" carrier="Bouygues IA" apn="" mvno_match_data="20820262" mvno_type="imsi" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ia" />
+  <apn mcc="208" mnc="20" carrier="Bouygues Telecom" apn="b2b" mvno_match_data="20820260" mvno_type="imsi" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default" />
+  <apn mcc="208" mnc="20" carrier="Bouygues Telecom" apn="b2b" mvno_match_data="20820261" mvno_type="imsi" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default" />
+  <apn mcc="208" mnc="20" carrier="Bouygues Telecom" apn="b2b" mvno_match_data="20820262" mvno_type="imsi" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default" />
+  <apn mcc="208" mnc="20" carrier="Bouygues Telecom" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" protocol="IPV4V6" type="default,supl,mms" />
+  <apn mcc="208" mnc="20" carrier="Bouygues Telecom IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="1487" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
+  <apn mcc="208" mnc="20" carrier="Bouygues XCAP" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" protocol="IPV4V6" type="xcap" />
   <apn carrier="Virgin FR" mcc="208" mnc="23" apn="virgin-mobile.fr" mmsc="http://virginmms.fr" mmsproxy="10.6.10.1" mmsport="8080" type="default,mms" />
   <apn carrier="Virgin Mobile" mcc="208" mnc="23" apn="virgin-mobile.fr" proxy="" port="" user="" password="" mmsc="" mvno_type="spn" mvno_match_data="Virgin" type="default,supl" />
   <apn carrier="Virgin MMS" mcc="208" mnc="23" apn="virgin-mobile.fr" proxy="" port="" user="" password="" mmsc="http://virginmms.fr" mmsproxy="10.6.10.1" mmsport="8080" mvno_type="spn" mvno_match_data="Virgin" type="mms" />
@@ -226,11 +229,18 @@
   <apn carrier="EI Telecom" mcc="208" mnc="26" apn="fnetnrj" proxy="" port="" user="" password="" mmsc="" mvno_type="spn" mvno_match_data="EI Telecom" type="default,supl" />
   <apn carrier="EI Telecom MMS" mcc="208" mnc="26" apn="mmsnrj" proxy="" port="" user="" password="" mmsc="http://mmsnrj" mmsproxy="10.143.156.5" mmsport="8080" mvno_type="spn" mvno_match_data="EI Telecom" type="mms" />
   <apn carrier="Syma" mcc="208" mnc="30" apn="symacom.fr" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
-  <apn carrier="BouyguesGPRS ISP" mcc="208" mnc="88" apn="ebouygtel.com" proxy="" port="" user="" password="" mmsc="" type="default,supl" />
-  <apn carrier="MMS Bouygues" mcc="208" mnc="88" apn="mmsbouygtel.com" proxy="" port="" user="" password="" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" mmsproxy="62.201.129.226" mmsport="8080" type="mms" />
   <apn mcc="208" mnc="09" carrier="SFR IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="27" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
   <apn mcc="208" mnc="09" carrier="SFR attach" apn="" carrier_id="27" protocol="IPV4V6" type="ia" />
   <apn mcc="208" mnc="09" carrier="SFR webphone" apn="sl2sfr" carrier_id="27" mmsc="http://mms1" mmsport="8080" mmsproxy="10.151.0.1" protocol="IPV4V6" type="default,mms,supl,dun,hipri,xcap" />
+  <apn mcc="208" mnc="21" carrier="Bouygues Telecom" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" protocol="IPV4V6" type="default,supl,mms" />
+  <apn mcc="208" mnc="21" carrier="Bouygues Telecom" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" protocol="IPV4V6" type="default,supl,mms" />
+  <apn mcc="208" mnc="21" carrier="Bouygues Telecom IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="1487" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
+  <apn mcc="208" mnc="21" carrier="Bouygues Telecom IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="1487" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
+  <apn mcc="208" mnc="21" carrier="Bouygues XCAP" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" protocol="IPV4V6" type="xcap" />
+  <apn mcc="208" mnc="21" carrier="Bouygues XCAP" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" protocol="IPV4V6" type="xcap" />
+  <apn mcc="208" mnc="88" carrier="Bouygues Telecom" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" mmsc="http://mms.bouyguestelecom.fr/mms/wapenc" protocol="IPV4V6" type="default,supl,mms" />
+  <apn mcc="208" mnc="88" carrier="Bouygues Telecom IMS" apn="ims" bearer_bitmask="14|18|20" carrier_id="1487" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
+  <apn mcc="208" mnc="88" carrier="Bouygues XCAP" apn="mmsbouygtel.com" authtype="1" carrier_id="1487" protocol="IPV4V6" type="xcap" />
   <apn carrier="NRJ WEB" mcc="209" mnc="01" apn="ofnew.fr" user="orange" password="orange" type="default,supl" />
   <apn carrier="Vodafone ES" mcc="214" mnc="01" apn="airtelwap.es" proxy="" port="" mmsc="" user="wap@wap" password="wap125" authtype="0" type="default,supl" />
   <apn carrier="Vodafone ES MMS" mcc="214" mnc="01" apn="mms.vodafone.net" proxy="" port="" mmsproxy="212.73.32.10" mmsport="80" mmsc="http://mmsc.vodafone.es/servlets/mms" user="wap@wap" password="wap125" authtype="0" type="mms" />
