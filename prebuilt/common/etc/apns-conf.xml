@@ -3144,6 +3144,12 @@
   <apn carrier="CMCC HTTP" mcc="460" mnc="20" apn="cmwap" type="default" proxy="10.0.0.172" port="80" user="wap" password="wap" protocol="IPV4V6" roaming_protocol="IPV4V6" />
   <apn carrier="CMCC MMS" mcc="460" mnc="20" apn="cmwap" type="mms" proxy="10.0.0.172" port="80" mmsc="http://mmsc.monternet.com" protocol="IPV4V6" roaming_protocol="IPV4V6" />
   <apn carrier="ims" mcc="460" mnc="20" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" />
+  <apn mcc="460" mnc="15" carrier="中国广电 (CBN) NET" apn="cbnet" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,ia,supl,xcap" />
+  <apn mcc="460" mnc="15" carrier="中国广电 (CBN) NET IMS" apn="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
+  <apn mcc="460" mnc="15" carrier="中国广电 (CBN) NET MMS" apn="cmwap" mmsc="http://mmsc.monternet.com" mmsport="80" mmsproxy="10.0.0.172" port="80" protocol="IPV4V6" proxy="10.0.0.172" roaming_protocol="IPV4V6" type="mms" />
+  <apn mcc="460" mnc="60" carrier="中国广电 (CBN) NET" apn="cmnet" protocol="IPV4V6" roaming_protocol="IPV4V6" type="default,ia,supl,xcap" />
+  <apn mcc="460" mnc="60" carrier="中国广电 (CBN) NET IMS" apn="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" type="ims" />
+  <apn mcc="460" mnc="60" carrier="中国广电 (CBN) NET MMS" apn="cmwap" mmsc="http://mmsc.monternet.com" mmsport="80" mmsproxy="10.0.0.172" port="80" protocol="IPV4V6" proxy="10.0.0.172" roaming_protocol="IPV4V6" type="mms" />
   <apn carrier="遠傳網際網路" mcc="466" mnc="01" apn="internet" user="" password="" type="default,supl" />
   <apn carrier="遠傳影音訊息" mcc="466" mnc="01" apn="fetnet01" proxy="" port="" mmsproxy="210.241.199.199" mmsport="9201" mmsc="http://mms" user="" password="" type="mms" />
   <apn carrier="FarEasTone" mcc="466" mnc="01" apn="internet" type="default,supl" />
