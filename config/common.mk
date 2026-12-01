@@ -272,6 +272,9 @@ DEVICE_PACKAGE_OVERLAYS += \
     vendor/cipher/overlay/common \
     vendor/cipher/overlay/no-rro
 
+PRODUCT_PACKAGES += \
+    CipherNfcOverlay
+
 
 ### Cipher Versioning Stuff Starts here 
 PRODUCT_VERSION_MAJOR = 8.0
