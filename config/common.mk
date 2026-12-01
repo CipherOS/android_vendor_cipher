@@ -54,6 +54,10 @@ endif
 PRODUCT_COPY_FILES += \
     vendor/cipher/config/permissions/backup.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/backup.xml
 
+# Cloned app exemption
+PRODUCT_COPY_FILES += \
+    vendor/cipher/prebuilt/common/etc/sysconfig/preinstalled-packages-platform-cipher-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-platform-cipher-product.xml
+
 # permission Priv-App
 PRODUCT_COPY_FILES += \
     vendor/cipher/config/permissions/privapp-permissions-omni.xml:system/etc/permissions/privapp-permissions-omni.xml
