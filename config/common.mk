@@ -127,6 +127,13 @@ PRODUCT_SYSTEM_PROPERTIES += \
 # Do not generate libartd.
 PRODUCT_ART_TARGET_INCLUDE_DEBUG_BUILD := false
 
+# Compress APEXes and use EROFS for APEX payloads (kernel 5.10+ only)
+CIPHER_COMPRESSED_APEX ?= false
+ifeq ($(CIPHER_COMPRESSED_APEX), true)
+PRODUCT_DEFAULT_APEX_PAYLOAD_TYPE := erofs
+PRODUCT_COMPRESSED_APEX := true
+endif
+
 # Strip the local variable table and the local variable type table to reduce
 # the size of the system image. This has no bearing on stack traces, but will
 # leave less information available via JDWP.
