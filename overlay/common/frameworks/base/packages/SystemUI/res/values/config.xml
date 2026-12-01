@@ -62,4 +62,10 @@
         <item>bottom_start:flashlight</item>
         <item>bottom_end:camera</item>
     </string-array>
+
+    <!-- Allow customizing the lockscreen shortcuts from Wallpaper & style -->
+    <bool name="custom_lockscreen_shortcuts_enabled">true</bool>
+
+    <!-- Long-press on the lockscreen shows the customize lockscreen entry point -->
+    <bool name="long_press_keyguard_customize_lockscreen_enabled">true</bool>
 </resources>
