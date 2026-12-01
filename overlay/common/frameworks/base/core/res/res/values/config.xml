@@ -316,4 +316,13 @@
          double tap gestures in non-action areas in the lock screen and launcher workspace to go to
          sleep. (Pairs with the com.android.systemui double_tap_to_sleep flag in release/.) -->
     <bool name="config_supportDoubleTapSleep">true</bool>
+
+    <!-- Haptic feedback when moving the text insertion/selection handles -->
+    <bool name="config_enableHapticTextHandle">true</bool>
+
+    <!-- Show gestural navigation hints after setup, gestures are the default -->
+    <bool name="config_showGesturalNavigationHints">true</bool>
+
+    <!-- Attach the navigation bar to the app during app transitions -->
+    <bool name="config_attachNavBarToAppDuringTransition">true</bool>
 </resources>
