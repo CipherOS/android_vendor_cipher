@@ -325,4 +325,7 @@
 
     <!-- Attach the navigation bar to the app during app transitions -->
     <bool name="config_attachNavBarToAppDuringTransition">true</bool>
+
+    <!-- Whether safe headphone volume is enabled or not (country specific). -->
+    <bool name="config_safe_media_volume_enabled">false</bool>
 </resources>
