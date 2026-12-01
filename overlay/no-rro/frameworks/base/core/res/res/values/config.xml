@@ -24,15 +24,6 @@
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
    
-    <!-- Default Font -->
-    <string name="config_bodyFontFamily">rmsans</string>
-    <string name="config_bodyFontFamilyMedium">rmsans-medium</string>
-
-    <!-- Name of a font family to use for headlines. If empty, falls back to platform default -->
-    <string name="config_headlineFontFamily">rmsans</string>
-    <string name="config_headlineFontFamilyMedium">rmsans-medium</string>
-    <string name="config_headlineFontFeatureSettings">rmsans-medium</string>
-
     <!-- The list of IMEs which should be disabled until used.
          This function suppresses update notifications for these pre-installed apps.
          We need to set this configuration carefully that they should not have functionarities

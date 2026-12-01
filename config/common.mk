@@ -268,7 +268,9 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     dalvik.vm.systemuicompilerfilter=speed
 
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/cipher/overlay
-DEVICE_PACKAGE_OVERLAYS += vendor/cipher/overlay/common
+DEVICE_PACKAGE_OVERLAYS += \
+    vendor/cipher/overlay/common \
+    vendor/cipher/overlay/no-rro
 
 
 ### Cipher Versioning Stuff Starts here 
