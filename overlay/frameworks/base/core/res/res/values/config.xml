@@ -55,5 +55,10 @@
          1: 2 button mode (back, home buttons + swipe up for overview)
          2: gestures only for back, home and overview -->
     <integer name="config_navBarInteractionMode">2</integer>
+
+    <!-- Whether device supports double tap to sleep. This will allow the user to enable/disable
+         double tap gestures in non-action areas in the lock screen and launcher workspace to go to
+         sleep. (Pairs with the com.android.systemui double_tap_to_sleep flag in release/.) -->
+    <bool name="config_supportDoubleTapSleep">true</bool>
 </resources>
 
