@@ -427,5 +427,5 @@ endif
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.launcher.depth.widget=true
 
-# Inherit vendor/cipher-extras if exists
-$(call inherit-product-if-exists, vendor/cipher-extra/cipher.mk)
+# Inherit vendor/cipher-apps if exists
+$(call inherit-product-if-exists, vendor/cipher-apps/cipher-apps.mk)
