@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-android.media.codec-all",
+    name: "aconfig-values-cipher-cp4a-android.media.codec-all",
     package: "android.media.codec",
     srcs: [
         "*_flag_values.textproto",

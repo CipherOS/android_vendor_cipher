@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-com.android.wm.shell-all",
+    name: "aconfig-values-cipher-cp4a-com.android.wm.shell-all",
     package: "com.android.wm.shell",
     srcs: [
         "*_flag_values.textproto",

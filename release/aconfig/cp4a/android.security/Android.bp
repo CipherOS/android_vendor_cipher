@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-android.security-all",
+    name: "aconfig-values-cipher-cp4a-android.security-all",
     package: "android.security",
     srcs: [
         "*_flag_values.textproto",

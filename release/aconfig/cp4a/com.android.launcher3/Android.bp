@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-com.android.launcher3-all",
+    name: "aconfig-values-cipher-cp4a-com.android.launcher3-all",
     package: "com.android.launcher3",
     srcs: [
         "*_flag_values.textproto",

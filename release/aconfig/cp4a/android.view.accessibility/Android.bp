@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-android.view.accessibility-all",
+    name: "aconfig-values-cipher-cp4a-android.view.accessibility-all",
     package: "android.view.accessibility",
     srcs: [
         "*_flag_values.textproto",

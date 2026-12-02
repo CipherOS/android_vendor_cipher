@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-com.android.systemui.shared-all",
+    name: "aconfig-values-cipher-cp4a-com.android.systemui.shared-all",
     package: "com.android.systemui.shared",
     srcs: [
         "*_flag_values.textproto",

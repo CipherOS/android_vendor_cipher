@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-android.content.pm-all",
+    name: "aconfig-values-cipher-cp4a-android.content.pm-all",
     package: "android.content.pm",
     srcs: [
         "*_flag_values.textproto",
