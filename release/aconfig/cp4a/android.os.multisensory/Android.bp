@@ -1,0 +1,7 @@
+aconfig_values {
+    name: "aconfig-values-cipher-android.os.multisensory-all",
+    package: "android.os.multisensory",
+    srcs: [
+        "*_flag_values.textproto",
+    ],
+}
