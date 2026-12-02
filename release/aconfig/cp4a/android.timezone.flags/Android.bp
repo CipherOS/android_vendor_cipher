@@ -1,7 +1,0 @@
-aconfig_values {
-    name: "aconfig-values-cipher-android.timezone.flags-all",
-    package: "android.timezone.flags",
-    srcs: [
-        "*_flag_values.textproto",
-    ],
-}

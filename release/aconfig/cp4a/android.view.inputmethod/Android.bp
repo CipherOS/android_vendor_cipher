@@ -1,7 +1,0 @@
-aconfig_values {
-    name: "aconfig-values-cipher-android.view.inputmethod-all",
-    package: "android.view.inputmethod",
-    srcs: [
-        "*_flag_values.textproto",
-    ],
-}

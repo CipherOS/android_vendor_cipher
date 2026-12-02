@@ -1,7 +1,0 @@
-aconfig_values {
-    name: "aconfig-values-cipher-com.android.intentresolver-all",
-    package: "com.android.intentresolver",
-    srcs: [
-        "*_flag_values.textproto",
-    ],
-}
