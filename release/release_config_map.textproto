@@ -1,14 +1,11 @@
+# CipherOS aconfig and build flag values, contributed to the AOSP release
+# config. Discovered automatically (vendor/*/release/release_config_map.textproto).
+#
+# Only values that differ from the AOSP release config go here. On a new
+# AOSP release, rename cp4a to the new release config and drop values that
+# AOSP now sets the same way.
+description: "CipherOS"
 default_containers: "product"
 default_containers: "system"
 default_containers: "system_ext"
 default_containers: "vendor"
-
-release_config {
-    name: "cp4a"
-    flag_value_files: "release_configs/cp4a.textproto"
-}
-
-build_config {
-    name: "cp4a"
-    flag_value_files: "build_config/cp4a.textproto"
-}
