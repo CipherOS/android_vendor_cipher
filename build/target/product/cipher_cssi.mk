@@ -20,6 +20,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, vendor/cipher/config/common_full_phone.mk)
 
 # Allow building generic target & ota tools
+# The GSI product doesn't ship SettingsIntelligence, Settings hides its search bar without it
+PRODUCT_PACKAGES += \
+    SettingsIntelligence
+
 TARGET_FORCE_OTA_PACKAGE := true
 PRODUCT_USE_DYNAMIC_PARTITION_SIZE := true
 TARGET_NO_KERNEL_OVERRIDE := true
